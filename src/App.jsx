@@ -89,7 +89,7 @@ export default function App() {
         </section>
 
         <section className="work-section section-pad" id="work">
-          <SectionHeading eyebrow="02 / SELECTED WORK" title={<>AERIAL STORIES<span className="accent-dot">.</span></>} note="A selection of themes from my aerial filming and cinematic video work. Select a project to find matching videos on YouTube."/>
+          <SectionHeading eyebrow="02 / SELECTED WORK" title={<>AERIAL STORIES<span className="accent-dot">.</span></>} note="A selection of my aerial filming and cinematic video work. Select a project to watch the video on YouTube."/>
           <div className="project-grid">
             {projects.map((project, index) => <ProjectCard key={project.title} project={project} index={index}/>)}
           </div>

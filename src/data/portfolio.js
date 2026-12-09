@@ -12,35 +12,34 @@ export const profile = {
   about: "From city skylines and metro movement to lakeside views and dramatic weather, I capture aerial footage with a focus on smooth movement, composition and atmosphere."
 };
 
-// Replace videoId values with your actual YouTube video IDs (or full video/Shorts URLs).
-// Until then, cards link to a mobile-compatible YouTube search rather than showing invented videos.
+// Exact YouTube video IDs (or full video/Shorts URLs) from @SwarajNayak-iphon.
 export const projects = [
   {
     title: "BTM Lake — Cinematic Aerial",
     category: "Landscape",
     description: "A calm aerial perspective over the lake and surrounding city.",
-    videoId: "",
+    videoId: "8nGpRu8Fc6U",
     search: "BTM Lake cinematic drone"
   },
   {
     title: "Metro Lines — City in Motion",
     category: "City & Infrastructure",
     description: "Aerial storytelling around the movement and geometry of the city.",
-    videoId: "",
+    videoId: "KXkKBmLEny4",
     search: "metro crossing drone Bangalore"
   },
   {
     title: "Night City — Building Orbit",
     category: "Architecture",
     description: "A night-time orbit capturing a building against the urban atmosphere.",
-    videoId: "",
+    videoId: "WANibrxuY2w",
     search: "night drone building orbit"
   },
   {
     title: "Sunlight Meets Rain",
     category: "Cinematic",
     description: "A dramatic weather moment with contrasting light across the city.",
-    videoId: "",
+    videoId: "oBaNeG2X2oI",
     search: "drone sunlight rain cinematic"
   }
 ];
