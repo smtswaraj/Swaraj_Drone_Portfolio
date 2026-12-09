@@ -12,8 +12,8 @@ export const profile = {
   about: "From city skylines and metro movement to lakeside views and dramatic weather, I capture aerial footage with a focus on smooth movement, composition and atmosphere."
 };
 
-// Replace videoId values with your actual YouTube video IDs.
-// Until then, cards link to a YouTube search on your channel rather than showing invented videos.
+// Replace videoId values with your actual YouTube video IDs (or full video/Shorts URLs).
+// Until then, cards link to a mobile-compatible YouTube search rather than showing invented videos.
 export const projects = [
   {
     title: "BTM Lake — Cinematic Aerial",

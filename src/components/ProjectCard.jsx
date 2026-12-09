@@ -8,12 +8,28 @@ const images = [
   "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85"
 ];
 
+function getProjectHref(project) {
+  const direct = (project.videoUrl || project.videoId || "").trim();
+  if (direct) {
+    if (/^https?:\/\//i.test(direct)) {
+      return direct;
+    }
+    return `https://www.youtube.com/watch?v=${encodeURIComponent(direct)}`;
+  }
+
+  if (project.search) {
+    // Use YouTube's global results endpoint because /@handle/search fails on mobile web and the YouTube app.
+    const query = [profile.name, project.search].filter(Boolean).join(" ");
+    return `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
+  }
+
+  return profile.youtube;
+}
+
 export default function ProjectCard({ project, index }) {
-  const href = project.videoId
-    ? `https://www.youtube.com/watch?v=${project.videoId}`
-    : `${profile.youtube}/search?query=${encodeURIComponent(project.search)}`;
+  const href = getProjectHref(project);
   return (
-    <a className={`project-card project-${index + 1}`} href={href} target="_blank" rel="noreferrer">
+    <a className={`project-card project-${index + 1}`} href={href} target="_blank" rel="noopener noreferrer">
       <div className="project-image" style={{ backgroundImage: `url(${images[index % images.length]})` }}>
         <span className="project-number">0{index + 1}</span>
         <span className="play-icon"><Play size={17} fill="currentColor"/></span>
