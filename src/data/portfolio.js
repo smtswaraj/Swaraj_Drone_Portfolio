@@ -5,6 +5,8 @@ export const profile = {
   location: "India",
   drone: "DJI Air 2S · 5.4K",
   youtube: "https://www.youtube.com/@SwarajNayak-iphon",
+  instagramHandle: "swarajnayak_drone",
+  instagram: "https://www.instagram.com/swarajnayak_drone/",
   email: "swarajnayakdipu227@gmail.com",
   phone: "7978441057",
   whatsapp: "https://wa.me/917978441057",

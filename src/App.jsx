@@ -122,10 +122,13 @@ export default function App() {
               {phoneReady && (
                 <>
                   <p><span>PHONE</span><a className="contact-link" href={`tel:+91${profile.phone.replace(/\D/g, "").slice(-10)}`}>{profile.phone}</a></p>
-                  {profile.whatsapp && <p><span>WHATSAPP</span><a className="contact-link" href={profile.whatsapp} target="_blank" rel="noreferrer">{profile.phone} <ArrowUpRight size={14}/></a></p>}
+                  {profile.whatsapp && <p><span>WHATSAPP</span><a className="contact-link" href={profile.whatsapp} target="_blank" rel="noopener noreferrer">{profile.phone} <ArrowUpRight size={14}/></a></p>}
                 </>
               )}
-              <a href={profile.youtube} target="_blank" rel="noreferrer">YouTube channel <ArrowUpRight size={15}/></a>
+              {profile.instagram && (
+                <p><span>INSTAGRAM</span><a className="contact-link" href={profile.instagram} target="_blank" rel="noopener noreferrer">@{profile.instagramHandle} <ArrowUpRight size={14}/></a></p>
+              )}
+              <p><span>YOUTUBE</span><a className="contact-link" href={profile.youtube} target="_blank" rel="noopener noreferrer">YouTube channel <ArrowUpRight size={14}/></a></p>
             </div>
           </div>
         </section>
