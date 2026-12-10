@@ -25,7 +25,7 @@ export default function Navbar() {
     <header className={scrolled || open ? "navbar scrolled" : "navbar"}>
       <a className="brand" href="#home" aria-label="Swaraj Nayak home">
         <BrandLogo size={42} />
-        <span>SWARAJ NAYAK<small>AERIAL VISUALS</small></span>
+        <span>SWARAJ NAYAKK<small>AERIAL VISUALS</small></span>
       </a>
       <button className="menu-toggle" onClick={() => setOpen(!open)} aria-label="Toggle navigation">
         {open ? <X size={21}/> : <Menu size={21}/>}
